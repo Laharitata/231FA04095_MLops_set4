@@ -1,0 +1,25 @@
+artifact_path: file:C:/Users/lahar/Downloads/231FA04095_Set4/mlruns/1/models/m-85e8dbee433c4216b3f8e90e40f7d6dd/artifacts
+flavors:
+  python_function:
+    env:
+      conda: conda.yaml
+      virtualenv: python_env.yaml
+    loader_module: mlflow.sklearn
+    model_path: model.skops
+    predict_fn: predict
+    python_version: 3.13.5
+  sklearn:
+    code: null
+    pickled_model: model.skops
+    serialization_format: skops
+    sklearn_version: 1.9.1
+    skops_trusted_types:
+    - numpy.dtype
+    - sklearn.tree._tree.Tree
+mlflow_version: 3.18.0
+model_id: m-85e8dbee433c4216b3f8e90e40f7d6dd
+model_size_bytes: 49078
+model_uuid: m-85e8dbee433c4216b3f8e90e40f7d6dd
+prompts: null
+run_id: daf7ddbb99c14c71ad6d9be5b0687d39
+utc_time_created: '2026-12-05 11:08:27.981583'
